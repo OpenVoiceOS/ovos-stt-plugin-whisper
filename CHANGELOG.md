@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6a1](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/tree/0.1.6a1) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/compare/0.1.5a3...0.1.6a1)
+
+**Merged pull requests:**
+
+- fix\(ci\): write step outputs to GITHUB\_OUTPUT, set-output is deprecated [\#21](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/pull/21) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.5a3](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/tree/0.1.5a3) (2026-09-19)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/compare/0.1.5a2...0.1.5a3)
