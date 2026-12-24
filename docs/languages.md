@@ -67,5 +67,7 @@ A language that the caller passes replaces the `lang` setting. See [Use from Pyt
 
 For Norwegian, the set has `no` and does not have `nb`.
 
+The issue [#23](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/issues/23) tracks these codes.
+
 ---
 [← Prev](models.md) · [Home](index.md) · [Next →](python.md)
