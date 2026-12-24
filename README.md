@@ -36,7 +36,7 @@ Add this to `mycroft.conf`:
 }
 ```
 
-`use_cuda` needs a CUDA GPU. Without it, the plugin runs on the CPU and logs a warning that inference is slow.
+`use_cuda` needs a CUDA GPU. If `use_cuda` is not `true`, the plugin runs on the CPU and logs a warning that inference is slow.
 
 | Key | Default | Effect |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Add this to `mycroft.conf`:
 | `ignore_warnings` | `false` | Do not log a message when `model` is not in the list of known models. |
 | `lang` | the `lang` of the `stt` section, or the global `lang` | The language of a call that passes no language. |
 
-A language that the caller passes replaces `lang`. The listener of a voice assistant passes a language with each utterance. See [Languages](docs/languages.md).
+A language that the caller passes replaces `lang`. `ovos-dinkum-listener` passes a language with each utterance. `ovos-simple-listener` passes none, so the plugin uses `lang` there. See [Languages](docs/languages.md).
 
 ## Example
 

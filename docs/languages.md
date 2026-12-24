@@ -60,7 +60,7 @@ A language that the caller passes replaces the `lang` setting. See [Use from Pyt
 | Hebrew | `iw` | `he` |
 | Javanese | `jw` | `jv` |
 
-`he` and `jv` are the standard tags. The OVOS tag normaliser changes `iw` to `he` and `jw` to `jv`. Thus, a `lang` setting for Hebrew or Javanese ends in `ValueError`. A voice assistant cannot use this plugin for these two languages. A Python caller can pass `iw` or `jw` to `execute()`.
+`he` and `jv` are the standard tags. The OVOS tag normaliser changes `iw` to `he` and `jw` to `jv`. Thus, a `lang` setting for Hebrew or Javanese ends in `ValueError`. A call that passes `he` or `jv` raises the same error. Thus, a voice assistant that passes one of these tags gets no transcript from this plugin. A Python caller can pass `iw` or `jw` to `execute()`.
 
 For Norwegian, the set has `no` and does not have `nb`.
 

@@ -53,7 +53,7 @@ The list does not restrict the value of `model`. For a value outside the list, t
 
 The plugin passes a language name to transformers for each language value except `auto`. Transformers raises `ValueError` when it gets a language for an English-only model.
 
-Thus, call an `.en` model with the language `auto`. A voice assistant passes a language with each utterance, so use a multilingual model there.
+Thus, call an `.en` model with the language `auto`. `ovos-dinkum-listener` passes a language with each utterance, so use a multilingual model with it.
 
 ## Device
 
