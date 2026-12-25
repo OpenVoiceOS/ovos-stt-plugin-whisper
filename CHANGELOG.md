@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6a2](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/tree/0.1.6a2) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/compare/0.1.6a1...0.1.6a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#24](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/pull/24) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.6a1](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/tree/0.1.6a1) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/compare/0.1.5a3...0.1.6a1)
