@@ -1,6 +1,6 @@
 # Languages
 <!-- agent-hint
-covers: language codes, language selection, automatic detection, Hebrew, Javanese and Tagalog codes
+covers: language codes, language selection, automatic detection and language aliases
 source: ovos_stt_plugin_whisper/__init__.py
 generated: no
 verify: python3 docs/check_examples.py
@@ -19,7 +19,7 @@ The plugin keeps the part before the first `-`, so `pt-BR` becomes `pt`. It pass
 
 ## Codes
 
-The plugin accepts 99 codes. These are the rows for the languages that have a language leader in OVOS:
+The plugin accepts 103 codes for 99 languages. These are the rows for the languages that have a language leader in OVOS:
 
 | Tag | Code | Accepted |
 | :--- | :--- | :--- |
@@ -53,21 +53,18 @@ With the language `auto`, the plugin passes no language, and Whisper detects it.
 
 A language that the caller passes replaces the `lang` setting. See [Use from Python](python.md) for the effect of `auto` in `transcribe()`.
 
-## Codes that fail
+## Language aliases
 
-| Language | Accepted code | Rejected code |
+The plugin accepts both codes in each row. They select the same language in Whisper.
+
+| Whisper language | Code | Alias |
 | :--- | :--- | :--- |
 | Hebrew | `iw` | `he` |
 | Javanese | `jw` | `jv` |
 | Tagalog | `tl` | `fil` |
+| Norwegian | `no` | `nb` |
 
-`he` and `jv` are the standard tags. The OVOS tag normaliser changes `iw` to `he` and `jw` to `jv`. Thus, a `lang` setting for Hebrew or Javanese ends in `ValueError`. A call that passes `he` or `jv` raises the same error. Thus, a voice assistant that passes one of these tags gets no transcript from this plugin. A Python caller can pass `iw` or `jw` to `execute()`.
-
-`ovos-plugin-manager` 2.2.0 also changes `tl` to `fil`. Thus, with that version, a `lang` setting for Tagalog ends in `ValueError`. A Python caller can pass `tl` to `execute()`.
-
-For Norwegian, the set has `no` and does not have `nb`.
-
-The issue [#23](https://github.com/OpenVoiceOS/ovos-stt-plugin-whisper/issues/23) tracks these codes.
+For example, if OVOS changes `iw` to `he`, the plugin still selects Hebrew. You can also pass a regional tag such as `he-IL`, `jv-ID`, `fil-PH` or `nb-NO` to `execute()`.
 
 ---
 [← Prev](models.md) · [Home](index.md) · [Next →](python.md)

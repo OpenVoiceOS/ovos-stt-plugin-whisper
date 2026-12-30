@@ -53,12 +53,14 @@ same("English-only column", all(r[2] == "none" or r[2].strip("`").endswith(".en"
 same("model count", f"lists {len(models)} known model names" in PAGES["docs/index.md"], True)
 
 same("language count in index.md", f"accepts {len(languages)} language codes" in PAGES["docs/index.md"], True)
-same("language count in languages.md", f"accepts {len(languages)} codes" in PAGES["docs/languages.md"], True)
+language_count = len(set(languages.values()))
+same("language count in languages.md",
+     f"accepts {len(languages)} codes for {language_count} languages" in PAGES["docs/languages.md"], True)
 for tag, code, accepted in rows("docs/languages.md", "Codes"):
     same(f"leader row {tag}", (code, accepted), (tag.split("-")[0], "yes" if tag.split("-")[0] in languages else "no"))
-for name, good, bad in rows("docs/languages.md", "Codes that fail"):
-    same(f"codes for {name}", (languages.get(good), bad in languages), (name.lower(), False))
-same("Norwegian codes", ("no" in languages, "nb" in languages), (True, False))
+for name, code, alias in rows("docs/languages.md", "Language aliases"):
+    same(f"codes for {name}", (name.lower(), name.lower()),
+         (languages.get(code), languages.get(alias)))
 
 pipeline = next(n for n in ast.walk(methods["__init__"])
                 if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "pipeline")

@@ -41,6 +41,7 @@ class WhisperSTT(STT):
         "hi": "hindi",
         "fi": "finnish",
         "vi": "vietnamese",
+        "he": "hebrew",
         "iw": "hebrew",
         "uk": "ukrainian",
         "el": "greek",
@@ -51,6 +52,7 @@ class WhisperSTT(STT):
         "hu": "hungarian",
         "ta": "tamil",
         "no": "norwegian",
+        "nb": "norwegian",
         "th": "thai",
         "ur": "urdu",
         "hr": "croatian",
@@ -111,6 +113,7 @@ class WhisperSTT(STT):
         "my": "myanmar",
         "bo": "tibetan",
         "tl": "tagalog",
+        "fil": "tagalog",
         "mg": "malagasy",
         "as": "assamese",
         "tt": "tatar",
@@ -119,6 +122,7 @@ class WhisperSTT(STT):
         "ha": "hausa",
         "ba": "bashkir",
         "jw": "javanese",
+        "jv": "javanese",
         "su": "sundanese",
     }
 
