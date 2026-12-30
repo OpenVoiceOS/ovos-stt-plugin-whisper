@@ -66,7 +66,7 @@ print(stt.execute(audio, language="en-US"))
 | :--- | :--- |
 | [Documentation index](docs/index.md) | The pages of this repository in reading order. |
 | [Models](docs/models.md) | The known model names, local models, English-only models and the device. |
-| [Languages](docs/languages.md) | The language codes, automatic detection and the codes that fail. |
+| [Languages](docs/languages.md) | Language codes, aliases and automatic detection. |
 | [Use from Python](docs/python.md) | The factory, the methods and their results. |
 | [OVOS technical manual: STT plugins](https://openvoiceos.github.io/beta-technical-manual/stt-plugins-reference/) | This plugin next to the other STT plugins of OVOS. |
 
